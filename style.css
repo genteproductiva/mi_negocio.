@@ -1,0 +1,152 @@
+/* ============================
+   RESET Y BASE
+============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffffff, #e8ecf3);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ============================
+   HEADER / HERO
+============================ */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #003366, #0099ff);
+    color: white;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.hero .logo {
+    width: 120px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* NAV */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffdd55;
+}
+
+/* ============================
+   SECCIONES GENERALES
+============================ */
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    text-align: center;
+    color: #0066cc;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+section i {
+    margin-right: 8px;
+    color: #0066cc;
+}
+
+/* ============================
+   MAPA
+============================ */
+iframe {
+    border-radius: 15px;
+}
+
+/* ============================
+   LINKS REDES
+============================ */
+#contacto a {
+    color: #0066cc;
+    font-weight: 600;
+    margin: 0 5px;
+}
+
+#contacto a:hover {
+    text-decoration: underline;
+}
+
+/* ============================
+   FOOTER
+============================ */
+.footer {
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    background: #003366;
+    color: white;
+}
+
+.footer p {
+    opacity: 0.9;
+}
+
+/* ============================
+   ANIMACIONES SUAVES
+============================ */
+section {
+    transition: 0.4s ease-in-out;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 768px) {
+    nav a {
+        margin: 0 8px;
+        font-size: 0.9rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        margin: 30px 15px;
+    }
+}
